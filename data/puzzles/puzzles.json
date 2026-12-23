@@ -1,0 +1,2920 @@
+[
+  {
+    "id": "counter-001",
+    "type": "battle",
+    "difficulty": 1,
+    "tags": [
+      "counter-math",
+      "ties",
+      "leader-defense"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 7000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0
+      },
+      "hand": [
+        2000,
+        2000,
+        0,
+        2000,
+        2000
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "A 7K Character is attacking your 5K Leader. How many Counter cards do you need?",
+    "options": [
+      {
+        "id": "a",
+        "label": "3 cards"
+      },
+      {
+        "id": "b",
+        "label": "2 cards"
+      },
+      {
+        "id": "c",
+        "label": "1 card"
+      },
+      {
+        "id": "d",
+        "label": "Not possible"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their attacker has 7000 power. Ties go to the attacker, so you need strictly more than 7000. Use the biggest Counters first: 2 cards (4000) gets you to 9000, which beats 7000. With one fewer you'd reach 7000, not enough.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "counter-002",
+    "type": "battle",
+    "difficulty": 1,
+    "tags": [
+      "counter-math",
+      "ties",
+      "leader-defense"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 5000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0
+      },
+      "hand": [
+        2000,
+        2000,
+        0
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "A 5K Character is attacking your 5K Leader. How many Counter cards do you need?",
+    "options": [
+      {
+        "id": "a",
+        "label": "0 cards"
+      },
+      {
+        "id": "b",
+        "label": "1 card"
+      },
+      {
+        "id": "c",
+        "label": "2 cards"
+      },
+      {
+        "id": "d",
+        "label": "Not possible"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their attacker has 5000 power. Ties go to the attacker, so you need strictly more than 5000. Use the biggest Counters first: 1 card (2000) gets you to 7000, which beats 5000. With one fewer you'd reach 5000, not enough.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "counter-003",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "counter-math",
+      "ties",
+      "leader-defense"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 8000,
+          "donAttached": 2
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 6000,
+        "donAttached": 0
+      },
+      "hand": [
+        2000,
+        2000,
+        2000,
+        0,
+        2000
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "An 8K Character with 2 DON!! is attacking your 6K Leader. How many Counter cards do you need?",
+    "options": [
+      {
+        "id": "a",
+        "label": "2 cards"
+      },
+      {
+        "id": "b",
+        "label": "Not possible"
+      },
+      {
+        "id": "c",
+        "label": "3 cards"
+      },
+      {
+        "id": "d",
+        "label": "4 cards"
+      }
+    ],
+    "recommended": "c",
+    "reasoning": "Their attacker has 10000 power (8000 base + 2 DON!!, which count on their own turn). Ties go to the attacker, so you need strictly more than 10000. Use the biggest Counters first: 3 cards (6000) gets you to 12000, which beats 10000. With one fewer you'd reach 10000, not enough.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "counter-004",
+    "type": "battle",
+    "difficulty": 3,
+    "tags": [
+      "counter-math",
+      "ties",
+      "leader-defense"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0
+      },
+      "hand": [
+        1000,
+        2000,
+        1000,
+        0
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "A 6K Character with 1 DON!! is attacking your 5K Leader. How many Counter cards do you need?",
+    "options": [
+      {
+        "id": "a",
+        "label": "0 cards"
+      },
+      {
+        "id": "b",
+        "label": "1 card"
+      },
+      {
+        "id": "c",
+        "label": "3 cards"
+      },
+      {
+        "id": "d",
+        "label": "2 cards"
+      }
+    ],
+    "recommended": "d",
+    "reasoning": "Their attacker has 7000 power (6000 base + 1 DON!!, which count on their own turn). Ties go to the attacker, so you need strictly more than 7000. Use the biggest Counters first: 2 cards (3000) gets you to 8000, which beats 7000. With one fewer you'd reach 7000, not enough.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "counter-005",
+    "type": "battle",
+    "difficulty": 3,
+    "tags": [
+      "counter-math",
+      "ties",
+      "leader-defense"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "leader",
+          "basePower": 6000,
+          "donAttached": 2
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0
+      },
+      "hand": [
+        2000,
+        1000,
+        0,
+        1000,
+        2000,
+        0
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "A 6K Leader with 2 DON!! is attacking your 5K Leader. How many Counter cards do you need?",
+    "options": [
+      {
+        "id": "a",
+        "label": "1 card"
+      },
+      {
+        "id": "b",
+        "label": "3 cards"
+      },
+      {
+        "id": "c",
+        "label": "0 cards"
+      },
+      {
+        "id": "d",
+        "label": "2 cards"
+      }
+    ],
+    "recommended": "d",
+    "reasoning": "Their attacker has 8000 power (6000 base + 2 DON!!, which count on their own turn). Ties go to the attacker, so you need strictly more than 8000. Use the biggest Counters first: 2 cards (4000) gets you to 9000, which beats 8000. With one fewer you'd reach 7000, not enough.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "counter-006",
+    "type": "battle",
+    "difficulty": 3,
+    "tags": [
+      "counter-math",
+      "ties",
+      "leader-defense"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 5000,
+          "donAttached": 3
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 6000,
+        "donAttached": 0
+      },
+      "hand": [
+        1000,
+        2000,
+        1000
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "A 5K Character with 3 DON!! is attacking your 6K Leader. How many Counter cards do you need?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Not possible"
+      },
+      {
+        "id": "b",
+        "label": "2 cards"
+      },
+      {
+        "id": "c",
+        "label": "3 cards"
+      },
+      {
+        "id": "d",
+        "label": "1 card"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their attacker has 8000 power (5000 base + 3 DON!!, which count on their own turn). Ties go to the attacker, so you need strictly more than 8000. Use the biggest Counters first: 2 cards (3000) gets you to 9000, which beats 8000. With one fewer you'd reach 8000, not enough.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "counter-007",
+    "type": "battle",
+    "difficulty": 4,
+    "tags": [
+      "counter-math",
+      "ties",
+      "leader-defense",
+      "not-possible"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 8000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0
+      },
+      "hand": [
+        2000,
+        1000,
+        1000,
+        0,
+        0
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "An 8K Character with 1 DON!! is attacking your 5K Leader. How many Counter cards do you need?",
+    "options": [
+      {
+        "id": "a",
+        "label": "1 card"
+      },
+      {
+        "id": "b",
+        "label": "Not possible"
+      },
+      {
+        "id": "c",
+        "label": "5 cards"
+      },
+      {
+        "id": "d",
+        "label": "2 cards"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their attacker has 9000 power (8000 base + 1 DON!!, which count on their own turn). Ties go to the attacker, so you need strictly more than 9000. Even discarding every Counter (4000) only reaches 9000, so it can't be stopped.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "counter-008",
+    "type": "battle",
+    "difficulty": 3,
+    "tags": [
+      "counter-math",
+      "ties",
+      "leader-defense",
+      "don-timing",
+      "not-possible"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1",
+      "6-5-5-2"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 2
+      },
+      "hand": [],
+      "attackerSide": "theirs"
+    },
+    "question": "A 6K Character is attacking your 5K Leader. How many Counter cards do you need?",
+    "options": [
+      {
+        "id": "a",
+        "label": "2 cards"
+      },
+      {
+        "id": "b",
+        "label": "3 cards"
+      },
+      {
+        "id": "c",
+        "label": "Not possible"
+      },
+      {
+        "id": "d",
+        "label": "1 card"
+      }
+    ],
+    "recommended": "c",
+    "reasoning": "Their attacker has 6000 power. DON!! on your Leader add nothing on their turn, so it stays at 5000. Ties go to the attacker, so you need strictly more than 6000. You have no Counters in hand, so it can't be stopped.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "counter-009",
+    "type": "battle",
+    "difficulty": 1,
+    "tags": [
+      "counter-math",
+      "ties",
+      "leader-defense",
+      "no-counter-needed"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 4000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0
+      },
+      "hand": [
+        1000,
+        0
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "A 4K Character is attacking your 5K Leader. How many Counter cards do you need?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Not possible"
+      },
+      {
+        "id": "b",
+        "label": "0 cards"
+      },
+      {
+        "id": "c",
+        "label": "1 card"
+      },
+      {
+        "id": "d",
+        "label": "2 cards"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their attacker has 4000 power. Ties go to the attacker, so you need strictly more than 4000. Your Leader already has 5000, which is higher, so you need no Counters.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "counter-010",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "counter-math",
+      "ties",
+      "character-defense"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "character",
+        "basePower": 4000,
+        "donAttached": 0
+      },
+      "hand": [
+        1000,
+        2000,
+        1000,
+        0
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "A 6K Character is attacking your 4K Character. How many Counter cards do you need?",
+    "options": [
+      {
+        "id": "a",
+        "label": "3 cards"
+      },
+      {
+        "id": "b",
+        "label": "2 cards"
+      },
+      {
+        "id": "c",
+        "label": "1 card"
+      },
+      {
+        "id": "d",
+        "label": "0 cards"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their attacker has 6000 power. Ties go to the attacker, so you need strictly more than 6000. Use the biggest Counters first: 2 cards (3000) gets you to 7000, which beats 6000. With one fewer you'd reach 6000, not enough.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "counter-011",
+    "type": "battle",
+    "difficulty": 4,
+    "tags": [
+      "counter-math",
+      "ties",
+      "character-defense",
+      "not-possible"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 7000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "character",
+        "basePower": 5000,
+        "donAttached": 0
+      },
+      "hand": [
+        2000,
+        0,
+        1000,
+        0,
+        0
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "A 7K Character with 1 DON!! is attacking your 5K Character. How many Counter cards do you need?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Not possible"
+      },
+      {
+        "id": "b",
+        "label": "3 cards"
+      },
+      {
+        "id": "c",
+        "label": "1 card"
+      },
+      {
+        "id": "d",
+        "label": "4 cards"
+      }
+    ],
+    "recommended": "a",
+    "reasoning": "Their attacker has 8000 power (7000 base + 1 DON!!, which count on their own turn). Ties go to the attacker, so you need strictly more than 8000. Even discarding every Counter (3000) only reaches 8000, so it can't be stopped.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "counter-012",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "counter-math",
+      "ties",
+      "character-defense",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1",
+      "6-5-5-2"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "leader",
+          "basePower": 6000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "character",
+        "basePower": 6000,
+        "donAttached": 2
+      },
+      "hand": [
+        1000,
+        1000,
+        1000
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "A 6K Leader with 1 DON!! is attacking your 6K Character. How many Counter cards do you need?",
+    "options": [
+      {
+        "id": "a",
+        "label": "1 card"
+      },
+      {
+        "id": "b",
+        "label": "3 cards"
+      },
+      {
+        "id": "c",
+        "label": "2 cards"
+      },
+      {
+        "id": "d",
+        "label": "Not possible"
+      }
+    ],
+    "recommended": "c",
+    "reasoning": "Their attacker has 7000 power (6000 base + 1 DON!!, which count on their own turn). DON!! on your Character add nothing on their turn, so it stays at 6000. Ties go to the attacker, so you need strictly more than 7000. Use the biggest Counters first: 2 cards (2000) gets you to 8000, which beats 7000. With one fewer you'd reach 7000, not enough.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "counter-013",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "counter-math",
+      "ties",
+      "character-defense",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1",
+      "6-5-5-2"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 8000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "character",
+        "basePower": 7000,
+        "donAttached": 1
+      },
+      "hand": [
+        1000,
+        1000,
+        0,
+        1000
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "An 8K Character is attacking your 7K Character. How many Counter cards do you need?",
+    "options": [
+      {
+        "id": "a",
+        "label": "0 cards"
+      },
+      {
+        "id": "b",
+        "label": "2 cards"
+      },
+      {
+        "id": "c",
+        "label": "3 cards"
+      },
+      {
+        "id": "d",
+        "label": "1 card"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their attacker has 8000 power. DON!! on your Character add nothing on their turn, so it stays at 7000. Ties go to the attacker, so you need strictly more than 8000. Use the biggest Counters first: 2 cards (2000) gets you to 9000, which beats 8000. With one fewer you'd reach 8000, not enough.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "counter-014",
+    "type": "battle",
+    "difficulty": 3,
+    "tags": [
+      "counter-math",
+      "ties",
+      "leader-defense"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 9000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 6000,
+        "donAttached": 0
+      },
+      "hand": [
+        2000,
+        1000,
+        1000,
+        2000,
+        1000
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "A 9K Character with 1 DON!! is attacking your 6K Leader. How many Counter cards do you need?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Not possible"
+      },
+      {
+        "id": "b",
+        "label": "3 cards"
+      },
+      {
+        "id": "c",
+        "label": "4 cards"
+      },
+      {
+        "id": "d",
+        "label": "2 cards"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their attacker has 10000 power (9000 base + 1 DON!!, which count on their own turn). Ties go to the attacker, so you need strictly more than 10000. Use the biggest Counters first: 3 cards (5000) gets you to 11000, which beats 10000. With one fewer you'd reach 10000, not enough.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "block-001",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "blocker",
+      "ties",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-2",
+      "7-1-2-2",
+      "7-1-4-1",
+      "6-5-5-2"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "leader",
+          "basePower": 5000,
+          "donAttached": 2
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 6000,
+        "donAttached": 0
+      },
+      "hand": [],
+      "attackerSide": "theirs",
+      "blocker": {
+        "kind": "character",
+        "basePower": 8000,
+        "donAttached": 2
+      }
+    },
+    "question": "A 5K Leader with 2 DON!! is attacking your 6K Leader. You Block with your 8K Character. You have no Counters. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "label": "The attack fails"
+      },
+      {
+        "id": "b",
+        "label": "Your Leader loses 1 Life"
+      },
+      {
+        "id": "c",
+        "label": "Your Blocker is KO'd"
+      }
+    ],
+    "recommended": "a",
+    "reasoning": "Their attacker has 7000 power. Blocking sends the attack to your Blocker instead of your Leader, so your Leader is safe. The Blocker has 8000 (its DON!! don't count on their turn). The attack is weaker, so nothing happens.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "block-002",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "blocker",
+      "ties",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-2",
+      "7-1-2-2",
+      "7-1-4-1",
+      "6-5-5-2"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 7000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0
+      },
+      "hand": [],
+      "attackerSide": "theirs",
+      "blocker": {
+        "kind": "character",
+        "basePower": 6000,
+        "donAttached": 1
+      }
+    },
+    "question": "A 7K Character is attacking your 5K Leader. You Block with your 6K Character. You have no Counters. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "label": "The attack fails"
+      },
+      {
+        "id": "b",
+        "label": "Your Blocker is KO'd"
+      },
+      {
+        "id": "c",
+        "label": "Your Leader loses 1 Life"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their attacker has 7000 power. Blocking sends the attack to your Blocker instead of your Leader, so your Leader is safe. The Blocker has 6000 (its DON!! don't count on their turn). The attack connects and your Blocker is KO'd.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "block-003",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "blocker",
+      "ties"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-2",
+      "7-1-2-2",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0
+      },
+      "hand": [],
+      "attackerSide": "theirs",
+      "blocker": {
+        "kind": "character",
+        "basePower": 7000,
+        "donAttached": 0
+      }
+    },
+    "question": "A 6K Character with 1 DON!! is attacking your 5K Leader. You Block with your 7K Character. You have no Counters. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Your Leader loses 1 Life"
+      },
+      {
+        "id": "b",
+        "label": "The attack fails"
+      },
+      {
+        "id": "c",
+        "label": "Your Blocker is KO'd"
+      }
+    ],
+    "recommended": "c",
+    "reasoning": "Their attacker has 7000 power. Blocking sends the attack to your Blocker instead of your Leader, so your Leader is safe. The Blocker has 7000. Ties go to the attacker, so it connects and your Blocker is KO'd.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "block-004",
+    "type": "battle",
+    "difficulty": 3,
+    "tags": [
+      "blocker",
+      "counter-math",
+      "ties",
+      "lethal-defense"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-2",
+      "7-1-2-2",
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0,
+        "life": 0
+      },
+      "hand": [
+        1000,
+        0
+      ],
+      "attackerSide": "theirs",
+      "blocker": {
+        "kind": "character",
+        "basePower": 8000,
+        "donAttached": 0
+      }
+    },
+    "question": "A 6K Character with 1 DON!! is attacking your 5K Leader (0 Life). You have an 8K Blocker and these Counters. Which play keeps you alive and your Blocker safe?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Don't block, use Counters"
+      },
+      {
+        "id": "b",
+        "label": "Block"
+      },
+      {
+        "id": "c",
+        "label": "Block, use Counters"
+      },
+      {
+        "id": "d",
+        "label": "Neither works"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their attacker has 7000. Your Leader has 5000, and the Blocker has 8000. Your Counters add up to 1000. The Blocker already beats the attacker, so just Block.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "block-005",
+    "type": "battle",
+    "difficulty": 4,
+    "tags": [
+      "blocker",
+      "counter-math",
+      "ties",
+      "lethal-defense",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-2",
+      "7-1-2-2",
+      "7-1-3-1-1",
+      "7-1-4-1",
+      "6-5-5-2"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 7000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0,
+        "life": 0
+      },
+      "hand": [
+        2000,
+        1000
+      ],
+      "attackerSide": "theirs",
+      "blocker": {
+        "kind": "character",
+        "basePower": 6000,
+        "donAttached": 1
+      }
+    },
+    "question": "A 7K Character with 1 DON!! is attacking your 5K Leader (0 Life). You have a 6K Blocker and these Counters. Which play keeps you alive and your Blocker safe?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Block, use Counters"
+      },
+      {
+        "id": "b",
+        "label": "Don't block, use Counters"
+      },
+      {
+        "id": "c",
+        "label": "Neither works"
+      },
+      {
+        "id": "d",
+        "label": "Block"
+      }
+    ],
+    "recommended": "a",
+    "reasoning": "Their attacker has 8000. Your Leader has 5000, and the Blocker has 6000 (its DON!! don't count either). Your Counters add up to 3000. The Blocker alone ties or loses, but with Counters it reaches 9000, which beats 8000. Don't block: your Leader only reaches 8000.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "block-006",
+    "type": "battle",
+    "difficulty": 4,
+    "tags": [
+      "blocker",
+      "counter-math",
+      "ties",
+      "lethal-defense",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-2",
+      "7-1-2-2",
+      "7-1-3-1-1",
+      "7-1-4-1",
+      "6-5-5-2"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 5000,
+          "donAttached": 2
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 6000,
+        "donAttached": 1,
+        "life": 0
+      },
+      "hand": [
+        2000,
+        1000
+      ],
+      "attackerSide": "theirs",
+      "blocker": {
+        "kind": "character",
+        "basePower": 4000,
+        "donAttached": 0
+      }
+    },
+    "question": "A 5K Character with 2 DON!! is attacking your 6K Leader (0 Life). You have a 4K Blocker and these Counters. Which play keeps you alive and your Blocker safe?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Neither works"
+      },
+      {
+        "id": "b",
+        "label": "Block"
+      },
+      {
+        "id": "c",
+        "label": "Block, use Counters"
+      },
+      {
+        "id": "d",
+        "label": "Don't block, use Counters"
+      }
+    ],
+    "recommended": "d",
+    "reasoning": "Their attacker has 7000. Your Leader has 6000 (your DON!! don't count on their turn), and the Blocker has 4000. Your Counters add up to 3000. Blocking even with Counters only reaches 7000, so the Blocker would be KO'd. Your Leader reaches 9000 with Counters, which beats 7000.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "block-007",
+    "type": "battle",
+    "difficulty": 3,
+    "tags": [
+      "blocker",
+      "counter-math",
+      "ties",
+      "lethal-defense"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-2",
+      "7-1-2-2",
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 8000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0,
+        "life": 0
+      },
+      "hand": [
+        1000,
+        1000,
+        0
+      ],
+      "attackerSide": "theirs",
+      "blocker": {
+        "kind": "character",
+        "basePower": 6000,
+        "donAttached": 0
+      }
+    },
+    "question": "An 8K Character with 1 DON!! is attacking your 5K Leader (0 Life). You have a 6K Blocker and these Counters. Which play keeps you alive and your Blocker safe?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Don't block, use Counters"
+      },
+      {
+        "id": "b",
+        "label": "Neither works"
+      },
+      {
+        "id": "c",
+        "label": "Block, use Counters"
+      },
+      {
+        "id": "d",
+        "label": "Block"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their attacker has 9000. Your Leader has 5000, and the Blocker has 6000. Your Counters add up to 2000. The Blocker reaches only 8000 and the Leader only 7000, both not above 9000, so one of them is lost.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "survive-001",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "life",
+      "counter-math",
+      "ties",
+      "lethal-defense"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 7000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0,
+        "life": 0
+      },
+      "hand": [
+        2000,
+        1000,
+        1000,
+        0
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "A 7K Character is attacking your 5K Leader (0 Life). Can you survive?",
+    "options": [
+      {
+        "id": "a",
+        "label": "No"
+      },
+      {
+        "id": "b",
+        "label": "Yes"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their attacker has 7000 power; your Leader has 5000. You need strictly more than 7000. Discarding the best Counters gets you to 8000 with 2 cards, so you survive.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "survive-002",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "life",
+      "counter-math",
+      "ties",
+      "lethal-defense"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 7000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0,
+        "life": 0
+      },
+      "hand": [
+        1000,
+        0,
+        0
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "A 7K Character is attacking your 5K Leader (0 Life). Can you survive?",
+    "options": [
+      {
+        "id": "a",
+        "label": "No"
+      },
+      {
+        "id": "b",
+        "label": "Yes"
+      }
+    ],
+    "recommended": "a",
+    "reasoning": "Their attacker has 7000 power; your Leader has 5000. You need strictly more than 7000. All your Counters together reach 6000, which is not more than 7000, so you lose.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "survive-003",
+    "type": "battle",
+    "difficulty": 3,
+    "tags": [
+      "life",
+      "counter-math",
+      "ties",
+      "lethal-defense",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "leader",
+          "basePower": 5000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 6000,
+        "donAttached": 1,
+        "life": 0
+      },
+      "hand": [
+        1000,
+        0
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "A 5K Leader with 1 DON!! is attacking your 6K Leader (0 Life). Can you survive?",
+    "options": [
+      {
+        "id": "a",
+        "label": "No"
+      },
+      {
+        "id": "b",
+        "label": "Yes"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their attacker has 6000 power; your Leader has 6000 (your DON!! don't count on their turn). You need strictly more than 6000. Discarding the best Counters gets you to 7000 with 1 card, so you survive.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "survive-004",
+    "type": "battle",
+    "difficulty": 3,
+    "tags": [
+      "life",
+      "multi-attack",
+      "counter-math",
+      "ties",
+      "lethal-defense"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 0
+        },
+        {
+          "kind": "character",
+          "basePower": 7000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0,
+        "life": 1
+      },
+      "hand": [
+        2000,
+        1000,
+        0
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "They attack your 5K Leader with a 6K Character and a 7K Character. Will you survive?",
+    "options": [
+      {
+        "id": "a",
+        "label": "No"
+      },
+      {
+        "id": "b",
+        "label": "Yes"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Your Leader has 5000. Their attackers have 6000, 7000. An attack connects when its power is at least your Leader's. Without Counters 2 of 2 connect, and you can take 1 hit before the next one loses the game. Spend your Counters well: the 6000 attack gets +2000. That leaves 1 hit, so you survive.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "survive-005",
+    "type": "battle",
+    "difficulty": 4,
+    "tags": [
+      "life",
+      "multi-attack",
+      "counter-math",
+      "ties",
+      "lethal-defense",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1",
+      "6-5-5-2"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 5000,
+          "donAttached": 0
+        },
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 0
+        },
+        {
+          "kind": "leader",
+          "basePower": 7000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 6000,
+        "donAttached": 1,
+        "life": 1
+      },
+      "hand": [
+        1000,
+        2000,
+        0
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "They attack your 6K Leader with a 5K Character, a 6K Character and a 7K Leader (1 DON!! attached). Will you survive?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Yes"
+      },
+      {
+        "id": "b",
+        "label": "No"
+      }
+    ],
+    "recommended": "a",
+    "reasoning": "Your Leader has 6000 (your DON!! don't count on their turn). Their attackers have 5000, 6000, 8000. An attack connects when its power is at least your Leader's. Without Counters 2 of 3 connect, and you can take 1 hit before the next one loses the game. Spend your Counters well: the 6000 attack gets +1000. That leaves 1 hit, so you survive.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "survive-006",
+    "type": "battle",
+    "difficulty": 4,
+    "tags": [
+      "life",
+      "multi-attack",
+      "counter-math",
+      "ties",
+      "lethal-defense",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1",
+      "6-5-5-2"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 7000,
+          "donAttached": 0
+        },
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 0
+        },
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0,
+        "life": 1
+      },
+      "hand": [
+        2000,
+        1000,
+        1000,
+        0
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "They attack your 5K Leader with a 7K Character, a 6K Character and a 6K Character (1 DON!! attached). Will you survive?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Yes"
+      },
+      {
+        "id": "b",
+        "label": "No"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Your Leader has 5000. Their attackers have 7000, 6000, 7000. An attack connects when its power is at least your Leader's. Without Counters 3 of 3 connect, and you can take 1 hit before the next one loses the game. Even the best use of your Counters (4000 total) leaves 2 hits, which is more than you can take, so you lose.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "survive-007",
+    "type": "battle",
+    "difficulty": 4,
+    "tags": [
+      "life",
+      "multi-attack",
+      "counter-math",
+      "ties",
+      "lethal-defense",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1",
+      "6-5-5-2"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 1
+        },
+        {
+          "kind": "character",
+          "basePower": 7000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0,
+        "life": 0
+      },
+      "hand": [
+        2000,
+        1000,
+        1000
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "They attack your 5K Leader with a 6K Character (1 DON!! attached) and a 7K Character. Will you survive?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Yes"
+      },
+      {
+        "id": "b",
+        "label": "No"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Your Leader has 5000. Their attackers have 7000, 7000. An attack connects when its power is at least your Leader's. Without Counters 2 of 2 connect, and any hit loses the game. Even the best use of your Counters (4000 total) leaves 1 hit, which is more than you can take, so you lose.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "survive-008",
+    "type": "battle",
+    "difficulty": 4,
+    "tags": [
+      "life",
+      "multi-attack",
+      "counter-math",
+      "ties",
+      "lethal-defense",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1",
+      "6-5-5-2"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 8000,
+          "donAttached": 1
+        },
+        {
+          "kind": "character",
+          "basePower": 5000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 6000,
+        "donAttached": 1,
+        "life": 0
+      },
+      "hand": [
+        2000,
+        2000,
+        1000,
+        1000
+      ],
+      "attackerSide": "theirs"
+    },
+    "question": "They attack your 6K Leader with an 8K Character (1 DON!! attached) and a 5K Character. Will you survive?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Yes"
+      },
+      {
+        "id": "b",
+        "label": "No"
+      }
+    ],
+    "recommended": "a",
+    "reasoning": "Your Leader has 6000 (your DON!! don't count on their turn). Their attackers have 9000, 5000. An attack connects when its power is at least your Leader's. Without Counters 1 of 2 connect, and any hit loses the game. Spend your Counters well: the 9000 attack gets +4000. That leaves 0 hits, so you survive.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "win-001",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "lethal",
+      "life",
+      "ties",
+      "counter-math"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-4-1",
+      "7-1-3-1-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 2
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0,
+        "life": 0
+      },
+      "hand": [
+        2000,
+        1000,
+        0
+      ],
+      "attackerSide": "yours"
+    },
+    "question": "You're attacking their 5K Leader (0 Life) with your 6K Character (2 DON!! attached). They have no Blockers and will use every Counter in their hand. Do you win?",
+    "options": [
+      {
+        "id": "a",
+        "label": "No"
+      },
+      {
+        "id": "b",
+        "label": "Yes"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Your attacker has 8000. Their Leader has 5000. With all Counters (3000) it reaches 8000. Ties go to the attacker, and 8000 is at least 8000, so the hit lands on 0 Life and you win.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "win-002",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "lethal",
+      "life",
+      "ties",
+      "counter-math"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-4-1",
+      "7-1-3-1-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "leader",
+          "basePower": 5000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 6000,
+        "donAttached": 0,
+        "life": 0
+      },
+      "hand": [
+        2000,
+        1000,
+        0
+      ],
+      "attackerSide": "yours"
+    },
+    "question": "You're attacking their 6K Leader (0 Life) with your 5K Leader (1 DON!! attached). They have no Blockers and will use every Counter in their hand. Do you win?",
+    "options": [
+      {
+        "id": "a",
+        "label": "No"
+      },
+      {
+        "id": "b",
+        "label": "Yes"
+      }
+    ],
+    "recommended": "a",
+    "reasoning": "Your attacker has 6000. Their Leader has 6000. With all Counters (3000) it reaches 9000. 6000 is below 9000, so they stop it and you don't win.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "win-003",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "lethal",
+      "life",
+      "ties",
+      "counter-math"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-4-1",
+      "7-1-3-1-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0,
+        "life": 0
+      },
+      "hand": [
+        1000,
+        0,
+        0
+      ],
+      "attackerSide": "yours"
+    },
+    "question": "You're attacking their 5K Leader (0 Life) with your 6K Character. They have no Blockers and will use every Counter in their hand. Do you win?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Yes"
+      },
+      {
+        "id": "b",
+        "label": "No"
+      }
+    ],
+    "recommended": "a",
+    "reasoning": "Your attacker has 6000. Their Leader has 5000. With all Counters (1000) it reaches 6000. Ties go to the attacker, and 6000 is at least 6000, so the hit lands on 0 Life and you win.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "win-004",
+    "type": "battle",
+    "difficulty": 3,
+    "tags": [
+      "lethal",
+      "life",
+      "multi-attack",
+      "counter-math"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 0
+        },
+        {
+          "kind": "character",
+          "basePower": 7000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0,
+        "life": 1
+      },
+      "hand": [
+        2000,
+        1000,
+        0
+      ],
+      "attackerSide": "yours"
+    },
+    "question": "You attack their 5K Leader with a 6K Character and a 7K Character. They have no Blockers and use their Counters as well as they can. Do you win?",
+    "options": [
+      {
+        "id": "a",
+        "label": "No"
+      },
+      {
+        "id": "b",
+        "label": "Yes"
+      }
+    ],
+    "recommended": "a",
+    "reasoning": "Their Leader has 5000. Your attackers have 6000, 7000. You need 2 hits to win. Without Counters 2 connect. Their best use of Counters (+2000 on the 6000 attack) leaves 1 hit. That's not enough, so you don't win.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "win-005",
+    "type": "battle",
+    "difficulty": 4,
+    "tags": [
+      "lethal",
+      "life",
+      "multi-attack",
+      "counter-math",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1",
+      "6-5-5-2"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 7000,
+          "donAttached": 0
+        },
+        {
+          "kind": "character",
+          "basePower": 7000,
+          "donAttached": 1
+        },
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0,
+        "life": 1
+      },
+      "hand": [
+        2000,
+        0,
+        0
+      ],
+      "attackerSide": "yours"
+    },
+    "question": "You attack their 5K Leader with a 7K Character, a 7K Character (1 DON!! attached) and a 6K Character. They have no Blockers and use their Counters as well as they can. Do you win?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Yes"
+      },
+      {
+        "id": "b",
+        "label": "No"
+      }
+    ],
+    "recommended": "a",
+    "reasoning": "Their Leader has 5000. Your attackers have 7000, 8000, 6000. You need 2 hits to win. Without Counters 3 connect. Their best use of Counters (+2000 on the 6000 attack) leaves 2 hits. That's enough, so you win.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "win-006",
+    "type": "battle",
+    "difficulty": 4,
+    "tags": [
+      "lethal",
+      "life",
+      "multi-attack",
+      "counter-math",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1",
+      "6-5-5-2"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "leader",
+          "basePower": 6000,
+          "donAttached": 2
+        },
+        {
+          "kind": "character",
+          "basePower": 7000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 6000,
+        "donAttached": 1,
+        "life": 1
+      },
+      "hand": [
+        1000,
+        0,
+        0
+      ],
+      "attackerSide": "yours"
+    },
+    "question": "You attack their 6K Leader with a 6K Leader (2 DON!! attached) and a 7K Character. They have no Blockers and use their Counters as well as they can. Do you win?",
+    "options": [
+      {
+        "id": "a",
+        "label": "No"
+      },
+      {
+        "id": "b",
+        "label": "Yes"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their Leader has 6000 (their DON!! don't count on your turn). Your attackers have 8000, 7000. You need 2 hits to win. Without Counters 2 connect. Their best use of Counters (none helps) leaves 2 hits. That's enough, so you win.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "win-007",
+    "type": "battle",
+    "difficulty": 4,
+    "tags": [
+      "lethal",
+      "life",
+      "multi-attack",
+      "counter-math",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1",
+      "6-5-5-2"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 5000,
+          "donAttached": 1
+        },
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 1
+        },
+        {
+          "kind": "character",
+          "basePower": 4000,
+          "donAttached": 3
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0,
+        "life": 2
+      },
+      "hand": [
+        1000,
+        1000,
+        0
+      ],
+      "attackerSide": "yours"
+    },
+    "question": "You attack their 5K Leader with a 5K Character (1 DON!! attached), a 6K Character (1 DON!! attached) and a 4K Character (3 DON!! attached). They have no Blockers and use their Counters as well as they can. Do you win?",
+    "options": [
+      {
+        "id": "a",
+        "label": "No"
+      },
+      {
+        "id": "b",
+        "label": "Yes"
+      }
+    ],
+    "recommended": "a",
+    "reasoning": "Their Leader has 5000. Your attackers have 6000, 7000, 7000. You need 3 hits to win. Without Counters 3 connect. Their best use of Counters (+2000 on the 6000 attack) leaves 2 hits. That's not enough, so you don't win.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "win-008",
+    "type": "battle",
+    "difficulty": 4,
+    "tags": [
+      "lethal",
+      "life",
+      "multi-attack",
+      "counter-math",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-3-1-1",
+      "7-1-4-1",
+      "6-5-5-2"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 0
+        },
+        {
+          "kind": "character",
+          "basePower": 5000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 6000,
+        "donAttached": 0,
+        "life": 0
+      },
+      "hand": [
+        1000,
+        0
+      ],
+      "attackerSide": "yours"
+    },
+    "question": "You attack their 6K Leader with a 6K Character and a 5K Character (1 DON!! attached). They have no Blockers and use their Counters as well as they can. Do you win?",
+    "options": [
+      {
+        "id": "a",
+        "label": "No"
+      },
+      {
+        "id": "b",
+        "label": "Yes"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their Leader has 6000. Your attackers have 6000, 6000. You need 1 hit to win. Without Counters 2 connect. Their best use of Counters (+1000 on the 6000 attack) leaves 1 hit. That's enough, so you win.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "outcome-001",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "ties",
+      "life"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 5000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0,
+        "life": 3
+      },
+      "hand": [],
+      "attackerSide": "theirs"
+    },
+    "question": "A 5K Character is attacking your 5K Leader. You have no Counters or Blockers. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "label": "The attack fails"
+      },
+      {
+        "id": "b",
+        "label": "Your Leader loses 1 Life"
+      },
+      {
+        "id": "c",
+        "label": "You lose the game"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their attacker has 5000 power; your target has 5000. Ties go to the attacker, so it connects. Your Leader takes a Life.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "outcome-002",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "ties",
+      "life"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 4000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0,
+        "life": 2
+      },
+      "hand": [],
+      "attackerSide": "theirs"
+    },
+    "question": "A 4K Character with 1 DON!! is attacking your 5K Leader. You have no Counters or Blockers. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "label": "You lose the game"
+      },
+      {
+        "id": "b",
+        "label": "Your Leader loses 1 Life"
+      },
+      {
+        "id": "c",
+        "label": "The attack fails"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their attacker has 5000 power; your target has 5000. Ties go to the attacker, so it connects. Your Leader takes a Life.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "outcome-003",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "ties",
+      "life",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "leader",
+          "basePower": 6000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 6000,
+        "donAttached": 1,
+        "life": 0
+      },
+      "hand": [],
+      "attackerSide": "theirs"
+    },
+    "question": "A 6K Leader with 1 DON!! is attacking your 6K Leader. You have no Counters or Blockers. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Your Leader loses 1 Life"
+      },
+      {
+        "id": "b",
+        "label": "The attack fails"
+      },
+      {
+        "id": "c",
+        "label": "You lose the game"
+      }
+    ],
+    "recommended": "c",
+    "reasoning": "Their attacker has 7000 power; your target has 6000 (your DON!! don't count on their turn). The attack connects. With 0 Life left, the hit ends the game.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "outcome-004",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "ties",
+      "character-defense",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "character",
+        "basePower": 5000,
+        "donAttached": 2
+      },
+      "hand": [],
+      "attackerSide": "theirs"
+    },
+    "question": "A 6K Character is attacking your 5K Character. You have no Counters or Blockers. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "label": "The attack fails"
+      },
+      {
+        "id": "b",
+        "label": "Your Character is KO'd"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their attacker has 6000 power; your target has 5000 (your DON!! don't count on their turn). The attack connects. Your Character is KO'd.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "outcome-005",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "ties",
+      "character-defense",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 5000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "character",
+        "basePower": 4000,
+        "donAttached": 3
+      },
+      "hand": [],
+      "attackerSide": "theirs"
+    },
+    "question": "A 5K Character is attacking your 4K Character. You have no Counters or Blockers. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Your Character is KO'd"
+      },
+      {
+        "id": "b",
+        "label": "The attack fails"
+      }
+    ],
+    "recommended": "a",
+    "reasoning": "Their attacker has 5000 power; your target has 4000 (your DON!! don't count on their turn). The attack connects. Your Character is KO'd.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "outcome-006",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "ties",
+      "life",
+      "don-timing"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 7000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 3,
+        "life": 1
+      },
+      "hand": [],
+      "attackerSide": "theirs"
+    },
+    "question": "A 7K Character is attacking your 5K Leader. You have no Counters or Blockers. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "label": "Your Leader loses 1 Life"
+      },
+      {
+        "id": "b",
+        "label": "The attack fails"
+      },
+      {
+        "id": "c",
+        "label": "You lose the game"
+      }
+    ],
+    "recommended": "a",
+    "reasoning": "Their attacker has 7000 power; your target has 5000 (your DON!! don't count on their turn). The attack connects. Your Leader takes a Life.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "don-001",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "don-timing",
+      "counter-math",
+      "attack"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "6-5-5-2",
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 5000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 6000,
+        "donAttached": 0,
+        "life": 2
+      },
+      "hand": [
+        2000,
+        1000,
+        0
+      ],
+      "attackerSide": "yours"
+    },
+    "question": "You're attacking their 6K Leader with your 5K Character. They'll use every Counter in their hand. How many more DON!! do you need to attach so the attack connects?",
+    "options": [
+      {
+        "id": "a",
+        "label": "5 DON!!"
+      },
+      {
+        "id": "b",
+        "label": "6 DON!!"
+      },
+      {
+        "id": "c",
+        "label": "4 DON!!"
+      },
+      {
+        "id": "d",
+        "label": "3 DON!!"
+      }
+    ],
+    "recommended": "c",
+    "reasoning": "With every Counter (3000) it can reach 9000. Your attacker has 5000, and ties go to you, so you need 4000 more: 4 DON!! at +1000 each.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "don-002",
+    "type": "battle",
+    "difficulty": 3,
+    "tags": [
+      "don-timing",
+      "counter-math",
+      "attack"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "6-5-5-2",
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "leader",
+          "basePower": 5000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 2,
+        "life": 3
+      },
+      "hand": [
+        2000,
+        1000,
+        1000,
+        0
+      ],
+      "attackerSide": "yours"
+    },
+    "question": "You're attacking their 5K Leader with your 5K Leader (1 DON!! attached). They'll use every Counter in their hand. How many more DON!! do you need to attach so the attack connects?",
+    "options": [
+      {
+        "id": "a",
+        "label": "5 DON!!"
+      },
+      {
+        "id": "b",
+        "label": "2 DON!!"
+      },
+      {
+        "id": "c",
+        "label": "3 DON!!"
+      },
+      {
+        "id": "d",
+        "label": "4 DON!!"
+      }
+    ],
+    "recommended": "c",
+    "reasoning": "Their DON!! don't count on your turn, so their Leader stays at 5000. With every Counter (4000) it can reach 9000. Your attacker has 6000, and ties go to you, so you need 3000 more: 3 DON!! at +1000 each.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "don-003",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "don-timing",
+      "counter-math",
+      "attack",
+      "character-target"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "6-5-5-2",
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 6000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "character",
+        "basePower": 4000,
+        "donAttached": 0
+      },
+      "hand": [
+        1000,
+        1000,
+        2000
+      ],
+      "attackerSide": "yours"
+    },
+    "question": "You're attacking their 4K Character with your 6K Character. They'll use every Counter in their hand. How many more DON!! do you need to attach so the attack connects?",
+    "options": [
+      {
+        "id": "a",
+        "label": "1 DON!!"
+      },
+      {
+        "id": "b",
+        "label": "2 DON!!"
+      },
+      {
+        "id": "c",
+        "label": "3 DON!!"
+      },
+      {
+        "id": "d",
+        "label": "4 DON!!"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "With every Counter (4000) it can reach 8000. Your attacker has 6000, and ties go to you, so you need 2000 more: 2 DON!! at +1000 each.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "don-004",
+    "type": "battle",
+    "difficulty": 3,
+    "tags": [
+      "don-timing",
+      "counter-math",
+      "attack"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "6-5-5-2",
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 7000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 6000,
+        "donAttached": 3,
+        "life": 2
+      },
+      "hand": [
+        2000,
+        0,
+        0,
+        1000,
+        1000
+      ],
+      "attackerSide": "yours"
+    },
+    "question": "You're attacking their 6K Leader with your 7K Character (1 DON!! attached). They'll use every Counter in their hand. How many more DON!! do you need to attach so the attack connects?",
+    "options": [
+      {
+        "id": "a",
+        "label": "3 DON!!"
+      },
+      {
+        "id": "b",
+        "label": "1 DON!!"
+      },
+      {
+        "id": "c",
+        "label": "2 DON!!"
+      },
+      {
+        "id": "d",
+        "label": "4 DON!!"
+      }
+    ],
+    "recommended": "c",
+    "reasoning": "Their DON!! don't count on your turn, so their Leader stays at 6000. With every Counter (4000) it can reach 10000. Your attacker has 8000, and ties go to you, so you need 2000 more: 2 DON!! at +1000 each.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "don-005",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "don-timing",
+      "counter-math",
+      "attack"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "6-5-5-2",
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "leader",
+          "basePower": 6000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0,
+        "life": 1
+      },
+      "hand": [
+        1000,
+        2000,
+        1000
+      ],
+      "attackerSide": "yours"
+    },
+    "question": "You're attacking their 5K Leader with your 6K Leader. They'll use every Counter in their hand. How many more DON!! do you need to attach so the attack connects?",
+    "options": [
+      {
+        "id": "a",
+        "label": "2 DON!!"
+      },
+      {
+        "id": "b",
+        "label": "4 DON!!"
+      },
+      {
+        "id": "c",
+        "label": "5 DON!!"
+      },
+      {
+        "id": "d",
+        "label": "3 DON!!"
+      }
+    ],
+    "recommended": "d",
+    "reasoning": "With every Counter (4000) it can reach 9000. Your attacker has 6000, and ties go to you, so you need 3000 more: 3 DON!! at +1000 each.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "don-006",
+    "type": "battle",
+    "difficulty": 3,
+    "tags": [
+      "don-timing",
+      "counter-math",
+      "attack",
+      "character-target"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "6-5-5-2",
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 4000,
+          "donAttached": 2
+        }
+      ],
+      "target": {
+        "kind": "character",
+        "basePower": 5000,
+        "donAttached": 1
+      },
+      "hand": [
+        1000,
+        1000,
+        2000,
+        0
+      ],
+      "attackerSide": "yours"
+    },
+    "question": "You're attacking their 5K Character with your 4K Character (2 DON!! attached). They'll use every Counter in their hand. How many more DON!! do you need to attach so the attack connects?",
+    "options": [
+      {
+        "id": "a",
+        "label": "3 DON!!"
+      },
+      {
+        "id": "b",
+        "label": "5 DON!!"
+      },
+      {
+        "id": "c",
+        "label": "2 DON!!"
+      },
+      {
+        "id": "d",
+        "label": "4 DON!!"
+      }
+    ],
+    "recommended": "a",
+    "reasoning": "Their DON!! don't count on your turn, so their Character stays at 5000. With every Counter (4000) it can reach 9000. Your attacker has 6000, and ties go to you, so you need 3000 more: 3 DON!! at +1000 each.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "don-007",
+    "type": "battle",
+    "difficulty": 2,
+    "tags": [
+      "don-timing",
+      "counter-math",
+      "attack"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "6-5-5-2",
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 8000,
+          "donAttached": 1
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 0,
+        "life": 2
+      },
+      "hand": [
+        2000,
+        1000,
+        1000,
+        0
+      ],
+      "attackerSide": "yours"
+    },
+    "question": "You're attacking their 5K Leader with your 8K Character (1 DON!! attached). They'll use every Counter in their hand. How many more DON!! do you need to attach so the attack connects?",
+    "options": [
+      {
+        "id": "a",
+        "label": "0 DON!!"
+      },
+      {
+        "id": "b",
+        "label": "3 DON!!"
+      },
+      {
+        "id": "c",
+        "label": "1 DON!!"
+      },
+      {
+        "id": "d",
+        "label": "2 DON!!"
+      }
+    ],
+    "recommended": "a",
+    "reasoning": "With every Counter (4000) it can reach 9000. Your attacker has 9000, and ties go to you, so you need nothing more: it already connects.",
+    "verifiedBy": "code"
+  },
+  {
+    "id": "don-008",
+    "type": "battle",
+    "difficulty": 3,
+    "tags": [
+      "don-timing",
+      "counter-math",
+      "attack"
+    ],
+    "rulesVersion": "comprehensive-rules-1.2.1",
+    "sources": [
+      "6-5-5-2",
+      "7-1-3-1-1",
+      "7-1-4-1"
+    ],
+    "scenario": {
+      "attackers": [
+        {
+          "kind": "character",
+          "basePower": 5000,
+          "donAttached": 0
+        }
+      ],
+      "target": {
+        "kind": "leader",
+        "basePower": 5000,
+        "donAttached": 2,
+        "life": 3
+      },
+      "hand": [
+        0,
+        0,
+        0
+      ],
+      "attackerSide": "yours"
+    },
+    "question": "You're attacking their 5K Leader with your 5K Character. They'll use every Counter in their hand. How many more DON!! do you need to attach so the attack connects?",
+    "options": [
+      {
+        "id": "a",
+        "label": "1 DON!!"
+      },
+      {
+        "id": "b",
+        "label": "0 DON!!"
+      },
+      {
+        "id": "c",
+        "label": "3 DON!!"
+      },
+      {
+        "id": "d",
+        "label": "2 DON!!"
+      }
+    ],
+    "recommended": "b",
+    "reasoning": "Their DON!! don't count on your turn, so their Leader stays at 5000. With every Counter (0) it can reach 5000. Your attacker has 5000, and ties go to you, so you need nothing more: it already connects.",
+    "verifiedBy": "code"
+  }
+]
