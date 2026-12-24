@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-  import { dayIndex, getDailyPuzzle } from "./daily.test";
+  import { dayIndex, getDailyPuzzle } from "./daily";
   import { puzzles } from "./puzzles";
 
   describe("daily", () => {
