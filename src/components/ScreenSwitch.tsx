@@ -11,7 +11,7 @@ export default function PuzzleApp() {
   const [view, setView] = useState<View>("card");
   const [puzzle, setPuzzle] = useState<Puzzle | null>(null);
   
-  if (view === "puzzle") {
+  if (view === "puzzle" && puzzle) {
     return <PuzzleScreen puzzle={puzzle} onBack={() => setView("card")} />
     
   }
