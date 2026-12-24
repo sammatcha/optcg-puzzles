@@ -25,6 +25,9 @@ jobs:
       - name: Lint code
         run: npm run lint
 
+      - name: Generate Next types
+        run: npx next typegen
+
       - name: Type check code
         run: npx tsc --noEmit
 
