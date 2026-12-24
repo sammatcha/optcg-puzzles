@@ -13,7 +13,7 @@ export default function DailyCard({onPlay}: {onPlay: () => void}) {
                 Daily puzzle
             </span>
             <h2 className="text-4xl font-extrabold tracking-tight text-slate-900 md:text-6xl dark:text-zinc-50">
-                Today's puzzle
+                {"Today's puzzle"}
             </h2>
             <p className="text-lg text-slate-600 dark:text-slate-400">Daily One Piece puzzles.</p>
 
@@ -22,7 +22,7 @@ export default function DailyCard({onPlay}: {onPlay: () => void}) {
                     onClick={onPlay}
                     className="rounded-full bg-black px-8 py-4 text-lg font-bold text-white hover:opacity-90 dark:bg-zinc-100 dark:text-zinc-900"
                 >
-                    Play today's puzzle
+                    {"Play today's puzzle"}
                 </button>
                 {/* <span className="text-sm text-slate-600">Next in 06:42:10</span> */}
             </div>
